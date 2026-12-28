@@ -1,5 +1,15 @@
-# ModNRO Releases
+# ModNRO
 
-Download mods from https://github.com/RuleOfNight/ModNro-Public/releases
+| Mod | Làm gì | Cập nhật | Tải |
+| --- | --- | --- | --- |
+| **Up Sức Mạnh & Vàng** | Tự đánh quái up sức mạnh và nhặt vàng | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/UpSucManhVang-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/UpSucManhVang-v2026.12.28-175606/UpSucManhVang.zip) |
+| **Up Đệ Tử** | Up đệ tử, có acc buff đậu | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/UpDeTu-Enhanced-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/UpDeTu-Enhanced-v2026.12.28-175606/UpDeTu-Enhanced.zip) |
+| **Săn Boss Sự Kiện** | Dò khu và săn boss sự kiện: Ma Bư Noel, Zombie Halloween | [28/12/2026 20:20](https://github.com/RuleOfNight/ModNro-Public/releases/tag/SanBossHalloween-v2026.12.28-202023) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/SanBossHalloween-v2026.12.28-202023/SanBossHalloween.zip) |
+| **Nhiệm Vụ Bò Mộng** | Làm nhiệm vụ Bò Mộng, nhiều acc phối hợp | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhiemVuBoMong-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhiemVuBoMong-v2026.12.28-175606/NhiemVuBoMong.zip) |
+| **Auto Doanh Trại** | Đi doanh trại | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/AutoDoanhTrai-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/AutoDoanhTrai-v2026.12.28-175606/AutoDoanhTrai.zip) |
+| **Auto Rương** | Đánh Đại hội võ thuật lần 23 lấy rương | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/AutoRuong-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/AutoRuong-v2026.12.28-175606/AutoRuong.zip) |
+| **Nhập Code** | Nhập một mã quà tặng cho nhiều acc | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhapCode-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhapCode-v2026.12.28-175606/NhapCode.zip) |
 
-Extract each mod into its own folder. Updates preserve local accounts and settings.
+- Giải nén mỗi mod vào một thư mục riêng rồi mở file `.exe` trong đó.
+- Đã có mod rồi thì bấm **Cập nhật** trong QLTK; tài khoản và cài đặt giữ nguyên.
+- Bấm vào ngày cập nhật để xem có gì mới.
