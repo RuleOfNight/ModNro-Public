@@ -2,7 +2,7 @@
 
 | Mod | Làm gì | Cập nhật | Tải |
 | --- | --- | --- | --- |
-| **Up Sức Mạnh & Vàng** | Tự đánh quái up sức mạnh và nhặt vàng | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/UpSucManhVang-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/UpSucManhVang-v2026.12.28-175606/UpSucManhVang.zip) |
+| **Up Sức Mạnh & Vàng** | Tự đánh quái up sức mạnh và nhặt vàng | [28/12/2026 22:41](https://github.com/RuleOfNight/ModNro-Public/releases/tag/UpSucManhVang-v2026.12.28-224104) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/UpSucManhVang-v2026.12.28-224104/UpSucManhVang.zip) |
 | **Up Đệ Tử** | Up đệ tử, có acc buff đậu | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/UpDeTu-Enhanced-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/UpDeTu-Enhanced-v2026.12.28-175606/UpDeTu-Enhanced.zip) |
 | **Săn Boss Sự Kiện** | Dò khu và săn boss sự kiện: Ma Bư Noel, Zombie Halloween | [28/12/2026 21:23](https://github.com/RuleOfNight/ModNro-Public/releases/tag/SanBossHalloween-v2026.12.28-212315) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/SanBossHalloween-v2026.12.28-212315/SanBossHalloween.zip) |
 | **Nhiệm Vụ Bò Mộng** | Làm nhiệm vụ Bò Mộng, nhiều acc phối hợp | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhiemVuBoMong-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhiemVuBoMong-v2026.12.28-175606/NhiemVuBoMong.zip) |
