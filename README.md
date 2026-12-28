@@ -8,7 +8,7 @@
 | **Nhiệm Vụ Bò Mộng** | Làm nhiệm vụ Bò Mộng, nhiều acc phối hợp | [28/12/2026 21:46](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhiemVuBoMong-v2026.12.28-214615) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhiemVuBoMong-v2026.12.28-214615/NhiemVuBoMong.zip) |
 | **Auto Doanh Trại** | Đi doanh trại | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/AutoDoanhTrai-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/AutoDoanhTrai-v2026.12.28-175606/AutoDoanhTrai.zip) |
 | **Auto Rương** | Đánh Đại hội võ thuật lần 23 lấy rương | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/AutoRuong-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/AutoRuong-v2026.12.28-175606/AutoRuong.zip) |
-| **Nhập Code** | Nhập một mã quà tặng cho nhiều acc | [28/12/2026 17:56](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhapCode-v2026.12.28-175606) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhapCode-v2026.12.28-175606/NhapCode.zip) |
+| **Nhập Code** | Nhập một mã quà tặng cho nhiều acc | [28/12/2026 21:46](https://github.com/RuleOfNight/ModNro-Public/releases/tag/NhapCode-v2026.12.28-214615) | [**Tải về**](https://github.com/RuleOfNight/ModNro-Public/releases/download/NhapCode-v2026.12.28-214615/NhapCode.zip) |
 
 - Giải nén mỗi mod vào một thư mục riêng rồi mở file `.exe` trong đó.
 - Đã có mod rồi thì bấm **Cập nhật** trong QLTK; tài khoản và cài đặt giữ nguyên.
